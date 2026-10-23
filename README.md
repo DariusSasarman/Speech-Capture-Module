@@ -2,7 +2,8 @@
 # Speech Capture module 
 
 (work in progress)
-This should be a small description of what I intend to build:
+
+This is a small description of what I intend to build:
 
 ## Hardware Part 		
 
